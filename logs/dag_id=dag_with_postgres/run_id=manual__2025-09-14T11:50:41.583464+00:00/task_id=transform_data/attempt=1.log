@@ -1,0 +1,51 @@
+[2025-09-14T11:50:50.955+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-14T11:50:51.007+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_with_postgres.transform_data manual__2025-09-14T11:50:41.583464+00:00 [queued]>
+[2025-09-14T11:50:51.023+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_with_postgres.transform_data manual__2025-09-14T11:50:41.583464+00:00 [queued]>
+[2025-09-14T11:50:51.024+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 6
+[2025-09-14T11:50:51.375+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): transform_data> on 2025-09-14 11:50:41.583464+00:00
+[2025-09-14T11:50:51.391+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=1459) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-09-14T11:50:51.394+0000] {standard_task_runner.py:63} INFO - Started process 1461 to run task
+[2025-09-14T11:50:51.393+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag_with_postgres', 'transform_data', 'manual__2025-09-14T11:50:41.583464+00:00', '--job-id', '23', '--raw', '--subdir', 'DAGS_FOLDER/dags_with_postgres.py', '--cfg-path', '/tmp/tmp0u3uomcc']
+[2025-09-14T11:50:51.398+0000] {standard_task_runner.py:91} INFO - Job 23: Subtask transform_data
+[2025-09-14T11:50:51.567+0000] {task_command.py:426} INFO - Running <TaskInstance: dag_with_postgres.transform_data manual__2025-09-14T11:50:41.583464+00:00 [running]> on host 904da4b4a269
+[2025-09-14T11:50:51.832+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Fahrezi' AIRFLOW_CTX_DAG_ID='dag_with_postgres' AIRFLOW_CTX_TASK_ID='transform_data' AIRFLOW_CTX_EXECUTION_DATE='2025-09-14T11:50:41.583464+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-14T11:50:41.583464+00:00'
+[2025-09-14T11:50:51.833+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-14T11:50:51.865+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-14T11:50:51.866+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/opt/airflow/dags/dags_with_postgres.py", line 22, in transform
+    df = kwargs['ti'].xcom_pull(key_id='extract')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 79, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: TaskInstance.xcom_pull() got an unexpected keyword argument 'key_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/dags_with_postgres.py", line 29, in transform
+    raise ValueError(f"Errror in transfrom: {e}")
+ValueError: Errror in transfrom: TaskInstance.xcom_pull() got an unexpected keyword argument 'key_id'
+[2025-09-14T11:50:51.960+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=dag_with_postgres, task_id=transform_data, run_id=manual__2025-09-14T11:50:41.583464+00:00, execution_date=20250914T115041, start_date=20250914T115051, end_date=20250914T115051
+[2025-09-14T11:50:51.984+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 23 for task transform_data (Errror in transfrom: TaskInstance.xcom_pull() got an unexpected keyword argument 'key_id'; 1461)
+[2025-09-14T11:50:52.015+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-09-14T11:50:52.053+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-14T11:50:52.103+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

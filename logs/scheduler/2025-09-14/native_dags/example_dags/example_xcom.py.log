@@ -1,0 +1,127 @@
+[2025-09-14T09:33:40.303+0000] {processor.py:161} INFO - Started process (PID=66) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:33:40.305+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:33:40.317+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:33:40.312+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:33:40.413+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:33:41.467+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:33:41.461+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_xcom
+[2025-09-14T09:33:41.534+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:33:41.533+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_xcom
+[2025-09-14T09:33:41.581+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:33:41.581+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_xcom
+[2025-09-14T09:33:41.584+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:33:41.584+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:33:41.627+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:33:41.626+0000] {dag.py:3118} INFO - Creating ORM DAG for example_xcom
+[2025-09-14T09:33:41.673+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:33:41.672+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:33:41.738+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 1.506 seconds
+[2025-09-14T09:34:12.600+0000] {processor.py:161} INFO - Started process (PID=124) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:34:12.608+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:34:12.630+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:34:12.627+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:34:12.689+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:34:12.823+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:34:12.822+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:34:12.942+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:34:12.941+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:34:13.047+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.474 seconds
+[2025-09-14T09:34:43.394+0000] {processor.py:161} INFO - Started process (PID=179) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:34:43.400+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:34:43.404+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:34:43.404+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:34:43.421+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:34:43.470+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:34:43.469+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:34:43.524+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:34:43.523+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:34:43.570+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.197 seconds
+[2025-09-14T09:35:15.566+0000] {processor.py:161} INFO - Started process (PID=237) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:35:15.567+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:35:15.570+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:35:15.569+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:35:15.582+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:35:15.615+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:35:15.614+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:35:15.651+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:35:15.650+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:35:15.695+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.139 seconds
+[2025-09-14T09:35:48.140+0000] {processor.py:161} INFO - Started process (PID=295) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:35:48.143+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:35:48.147+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:35:48.146+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:35:48.168+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:35:48.219+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:35:48.218+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:35:48.278+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:35:48.277+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:35:48.324+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.198 seconds
+[2025-09-14T09:36:21.072+0000] {processor.py:161} INFO - Started process (PID=353) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:36:21.074+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:36:21.078+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:36:21.077+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:36:21.093+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:36:21.132+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:36:21.131+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:36:21.175+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:36:21.174+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:36:21.207+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.149 seconds
+[2025-09-14T09:36:53.705+0000] {processor.py:161} INFO - Started process (PID=411) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:36:53.708+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:36:53.712+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:36:53.712+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:36:53.726+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:36:53.768+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:36:53.768+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:36:53.826+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:36:53.825+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:36:53.877+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.201 seconds
+[2025-09-14T09:37:25.888+0000] {processor.py:161} INFO - Started process (PID=469) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:37:25.890+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:37:25.896+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:37:25.894+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:37:25.930+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:37:25.987+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:37:25.986+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:37:26.041+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:37:26.041+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:37:26.125+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.266 seconds
+[2025-09-14T09:37:58.769+0000] {processor.py:161} INFO - Started process (PID=527) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:37:58.772+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:37:58.785+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:37:58.783+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:37:58.811+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:37:58.859+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:37:58.858+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:37:58.903+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:37:58.902+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:37:58.944+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.189 seconds
+[2025-09-14T09:38:31.634+0000] {processor.py:161} INFO - Started process (PID=585) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:38:31.636+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:38:31.639+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:38:31.638+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:38:31.653+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:38:31.700+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:38:31.700+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:38:31.740+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:38:31.739+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:38:31.779+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.157 seconds
+[2025-09-14T09:39:04.340+0000] {processor.py:161} INFO - Started process (PID=643) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:39:04.351+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:39:04.354+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:39:04.353+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:39:04.364+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:39:04.398+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:39:04.398+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:39:04.429+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:39:04.429+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:39:04.531+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.200 seconds
+[2025-09-14T09:39:37.304+0000] {processor.py:161} INFO - Started process (PID=701) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:39:37.367+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:39:37.371+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:39:37.371+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:39:37.394+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:39:37.463+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:39:37.463+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:39:37.527+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:39:37.527+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:39:37.584+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.292 seconds
+[2025-09-14T09:40:09.450+0000] {processor.py:161} INFO - Started process (PID=758) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:40:09.451+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:40:09.454+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:40:09.453+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:40:09.467+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:40:09.508+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:40:09.508+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:40:09.548+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:40:09.548+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:40:09.584+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.145 seconds
+[2025-09-14T09:42:42.207+0000] {processor.py:161} INFO - Started process (PID=62) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:42:42.209+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:42:42.214+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:42:42.213+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:42:42.246+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:42:42.872+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:42:42.870+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_xcom
+[2025-09-14T09:42:42.895+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:42:42.894+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_xcom
+[2025-09-14T09:42:42.919+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:42:42.918+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_xcom
+[2025-09-14T09:42:42.924+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:42:42.920+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:42:42.987+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:42:42.986+0000] {dag.py:3118} INFO - Creating ORM DAG for example_xcom
+[2025-09-14T09:42:43.012+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:42:43.011+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:42:43.077+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.885 seconds
+[2025-09-14T09:43:13.479+0000] {processor.py:161} INFO - Started process (PID=120) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:43:13.481+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:43:13.483+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:43:13.482+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:43:13.494+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:43:13.524+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:43:13.523+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:43:13.553+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:43:13.553+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:43:13.588+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.117 seconds
+[2025-09-14T09:43:43.746+0000] {processor.py:161} INFO - Started process (PID=178) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:43:43.747+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:43:43.749+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:43:43.749+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:43:43.758+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:43:43.784+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:43:43.784+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:43:43.813+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:43:43.813+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:43:43.849+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.111 seconds
+[2025-09-14T09:44:14.037+0000] {processor.py:161} INFO - Started process (PID=236) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:44:14.039+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T09:44:14.044+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:44:14.043+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:44:14.073+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T09:44:14.126+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:44:14.126+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-14T09:44:14.197+0000] {logging_mixin.py:188} INFO - [2025-09-14T09:44:14.197+0000] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T09:44:14.263+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.239 seconds

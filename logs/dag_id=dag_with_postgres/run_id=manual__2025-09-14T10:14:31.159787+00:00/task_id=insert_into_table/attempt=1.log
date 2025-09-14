@@ -1,0 +1,55 @@
+[2025-09-14T10:14:35.949+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-14T10:14:36.015+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_with_postgres.insert_into_table manual__2025-09-14T10:14:31.159787+00:00 [queued]>
+[2025-09-14T10:14:36.040+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_with_postgres.insert_into_table manual__2025-09-14T10:14:31.159787+00:00 [queued]>
+[2025-09-14T10:14:36.041+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 6
+[2025-09-14T10:14:36.087+0000] {taskinstance.py:2330} INFO - Executing <Task(PostgresOperator): insert_into_table> on 2025-09-14 10:14:31.159787+00:00
+[2025-09-14T10:14:36.101+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=356) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-09-14T10:14:36.105+0000] {standard_task_runner.py:63} INFO - Started process 357 to run task
+[2025-09-14T10:14:36.106+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag_with_postgres', 'insert_into_table', 'manual__2025-09-14T10:14:31.159787+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/dags_with_postgres.py', '--cfg-path', '/tmp/tmp9os8gbqo']
+[2025-09-14T10:14:36.108+0000] {standard_task_runner.py:91} INFO - Job 7: Subtask insert_into_table
+[2025-09-14T10:14:36.245+0000] {task_command.py:426} INFO - Running <TaskInstance: dag_with_postgres.insert_into_table manual__2025-09-14T10:14:31.159787+00:00 [running]> on host 904da4b4a269
+[2025-09-14T10:14:36.536+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Fahrezi' AIRFLOW_CTX_DAG_ID='dag_with_postgres' AIRFLOW_CTX_TASK_ID='insert_into_table' AIRFLOW_CTX_EXECUTION_DATE='2025-09-14T10:14:31.159787+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-14T10:14:31.159787+00:00'
+[2025-09-14T10:14:36.538+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-14T10:14:36.591+0000] {sql.py:276} INFO - Executing: 
+            insert into dag_runs (dt, dag_id) values ('2025-09-14', 'dag_with_postgres)
+        
+[2025-09-14T10:14:36.619+0000] {base.py:84} INFO - Using connection ID 'postgres_localhost' for task execution.
+[2025-09-14T10:14:36.657+0000] {base.py:84} INFO - Using connection ID 'postgres_localhost' for task execution.
+[2025-09-14T10:14:36.690+0000] {sql.py:470} INFO - Running statement: 
+            insert into dag_runs (dt, dag_id) values ('2025-09-14', 'dag_with_postgres)
+        , parameters: None
+[2025-09-14T10:14:36.703+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-14T10:14:36.705+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/operators/sql.py", line 282, in execute
+    output = hook.run(
+             ^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 418, in run
+    self._run_command(cur, sql_statement, parameters)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 475, in _run_command
+    cur.execute(sql_statement)
+psycopg2.errors.SyntaxError: unterminated quoted string at or near "'dag_with_postgres)
+        "
+LINE 2: ... into dag_runs (dt, dag_id) values ('2025-09-14', 'dag_with_...
+                                                             ^
+
+[2025-09-14T10:14:36.742+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=dag_with_postgres, task_id=insert_into_table, run_id=manual__2025-09-14T10:14:31.159787+00:00, execution_date=20250914T101431, start_date=20250914T101436, end_date=20250914T101436
+[2025-09-14T10:14:36.787+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 7 for task insert_into_table (unterminated quoted string at or near "'dag_with_postgres)
+        "
+LINE 2: ... into dag_runs (dt, dag_id) values ('2025-09-14', 'dag_with_...
+                                                             ^
+; 357)
+[2025-09-14T10:14:36.810+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-09-14T10:14:36.849+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-14T10:14:36.851+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
